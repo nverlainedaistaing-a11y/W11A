@@ -1,4 +1,3 @@
-
 /***Creation of three product objects */
 const products = [
     {
